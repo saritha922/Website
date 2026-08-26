@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+
+    <center>
+      <fieldset>
+        <legend><h1>Login</h1></legend>
+      
+    
+    <center>
+    <form action="./shop.html" method="get">
+
+        <label for="email"><b>Email/Username</b></label><br><br>
+        <input
+            type="email"
+            id="email"
+            pattern="[a-z0-9]+@(gmail|yahoo)\.(com|co|in|org)"
+            title="Enter a valid email like example@gmail.com"
+            required
+            autofocus
+            placeholder="Email/Username"
+        >
+
+        <br><br>
+
+        <label for="password"><b>Password</b></label><br><br>
+        <input
+            type="password"
+            id="password"
+            pattern="(?=.*[A-Za-z])(?=.*[0-9]).{8,16}"
+            title="Password must contain letters and numbers and be 8 to 16 characters"
+            required
+            placeholder="Password"
+        >
+
+        <br><br>
+
+        <input type="submit" value="Login">
+    </form>
+    </center>
+    </fieldset>
+    </center>
+</body>
+</html>
